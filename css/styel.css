@@ -1,0 +1,265 @@
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --main-color: #343434;
+}
+
+.main-color {
+    color: var(--main-color);
+}
+
+.bg-main {
+    background-color: var(--main-color);
+}
+.navbar-nav .nav-link.active{
+    border-bottom: black solid 3px;
+}
+
+/* star home  */
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url(../imege/bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.content-header h5 {
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.content-header h2 span {
+    font-size: 65px;
+    font-weight: 400;
+
+}
+
+.content-header h2 {
+    font-size: 65px;
+    font-weight: 100;
+}
+
+.icon ul li a {
+    color: white;
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    border: 1px solid black;
+    padding: 8px;
+}
+
+/* end home  */
+
+/* start About */
+.Services .Services-header h3 {
+    font-size: 60px;
+    font-weight: bold;
+    border-bottom: #ccc 1px dashed;
+    display: inline-block;
+}
+
+/* end About */
+/* start Services */
+.card .icon i {
+    margin: auto;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+    background-color: #cccccc28;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: all .5s;
+}
+
+.card:hover .icon i {
+    color: white;
+    background-color: #343434;
+}
+
+/* end Services */
+/* start work */
+.Works .Works-header h3 {
+    font-size: 60px;
+    font-weight: bold;
+    border-bottom: #ccc 1px dashed;
+    display: inline-block;
+}
+
+.Works .img {
+    position: relative;
+    overflow: hidden;
+}
+
+.Works .img .layer {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.766);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.6s;
+}
+
+.Works .img:hover .layer {
+    opacity: 1;
+}
+
+.Works .layer .ico {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+    font-size: 20px;
+}
+
+.nav-pills .nav-link.active {
+    background-color: transparent;
+    border-bottom: black 4px solid;
+
+}
+
+/* end work */
+/* start Clients */
+.Clients .container .clints-header h3 {
+    font-size: 60px;
+    font-weight: bold;
+    border-bottom: #ccc 1px dashed;
+    display: inline-block;
+}
+
+.Clients .container .carousel-inner .carousel-item img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+
+
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #343434;
+}
+
+/* end Clients */
+/* start team */
+.Team .team-header h3 {
+    font-size: 60px;
+    font-weight: bold;
+    border-bottom: #ccc 1px dashed;
+    display: inline-block;
+
+}
+
+.Team .img {
+    position: relative;
+    overflow: hidden;
+}
+
+.Team .img img {
+    transition: all 0.9s;
+}
+
+.Team .img:hover img {
+    transform: scale(1.1);
+}
+
+
+
+.Team .layer {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.67);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transform: rotateY(180deg);
+    transition: all 0.9s ease;
+}
+
+.Team .img:hover .layer {
+    opacity: 1;
+    transform: rotateY(0deg);
+}
+
+.Team .icons {
+    display: flex;
+    gap: 15px;
+}
+
+.Team .icons i {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.5s ease;
+}
+
+.Team .icons i:hover {
+    background-color: white;
+    color: black;
+}
+
+.Team .img:hover .icons i {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* end team */
+/* start Contact */
+.Contact .contact-header h3 {
+    font-size: 60px;
+    font-weight: bold;
+    border-bottom: #ccc 1px dashed;
+    display: inline-block;
+
+}
+div.icone i{
+    width: 60px;
+    height: 60px;
+    background-color: #cccccc7e;
+    color: #343434;
+   font-size: 30px;
+    padding: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.6s;
+    
+}
+div.icone:hover i{
+    background-color: #343434;
+    color: #ccc;
+}
+.btn-dark:hover{
+    background-color: white;
+    color: black;
+}
+
+/* end Contact */
